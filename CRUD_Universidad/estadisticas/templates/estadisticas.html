@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}Estadísticas{% endblock %}
+
+{% block body %}
+<div class="row">
+    <div class="col-12">
+        <h1>📊 Panel de Estadísticas</h1>
+        <div class="alert alert-info">
+            Esta funcionalidad solo está disponible en la versión PREMIUM
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card bg-primary text-white">
+            <div class="card-body text-center">
+                <h3>{{total_cursos}}</h3>
+                <p>Total de Cursos</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card bg-success text-white">
+            <div class="card-body text-center">
+                <h3>{{total_creditos}}</h3>
+                <p>Total de Créditos</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card bg-info text-white">
+            <div class="card-body text-center">
+                <h3>{{promedio_creditos}}</h3>
+                <p>Promedio de Créditos</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+        <a href="/" class="btn btn-secondary">← Volver</a>
+    </div>
+</div>
+{% endblock %}
